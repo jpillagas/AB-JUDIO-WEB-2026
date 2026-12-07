@@ -106,20 +106,23 @@ export default function EcuadorLanding() {
             </p>
           </ScrollReveal>
 
-          <div className="mt-10 grid grid-cols-3 gap-x-3 gap-y-6 sm:grid-cols-4 md:grid-cols-6 md:gap-x-4 md:gap-y-7">
+          <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-4">
             {ecuadorTeam.map((person) => (
               <div key={person.name} className="text-center">
-                <div className="relative mx-auto aspect-square w-full max-w-[110px] overflow-hidden rounded-full bg-white/10 ring-1 ring-white/15 sm:max-w-[120px]">
+                <div className="relative mx-auto aspect-square w-full max-w-[120px] overflow-hidden rounded-full bg-white/10 ring-1 ring-white/15 sm:max-w-[132px]">
                   <Image
                     src={person.image}
-                    alt={person.name}
+                    alt={`${person.name}, ${person.role}`}
                     fill
-                    sizes="120px"
+                    sizes="132px"
                     className="object-cover object-top"
                   />
                 </div>
                 <p className="mt-2.5 text-[11px] font-medium leading-snug text-white sm:text-xs">
                   {person.name}
+                </p>
+                <p className="mt-1 text-[10px] leading-snug text-bone/65 sm:text-[11px]">
+                  {person.role}
                 </p>
               </div>
             ))}
