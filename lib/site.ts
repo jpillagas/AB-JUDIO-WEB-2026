@@ -240,50 +240,57 @@ export const ecuadorLanding = {
 export const ecuadorTeam = [
   {
     name: "Sebastian Cevallos",
+    role: "Abogado especializado en migración",
     image: "/imagenes/ecuador/team/sebastian-cevallos.jpg",
   },
   {
     name: "Valeria Coronel",
+    role: "Manager Cuenca / Asistente legal",
     image: "/imagenes/ecuador/team/valeria-coronel.jpg",
   },
   {
     name: "Pablo Barrera",
+    role: "Servicio al cliente / Abogado",
     image: "/imagenes/ecuador/team/pablo-barrera.jpg",
   },
   {
     name: "Paul Espejo",
+    role: "Servicio al cliente",
     image: "/imagenes/ecuador/team/paul-espejo.jpg",
   },
   {
     name: "Camila Barrionuevo",
+    role: "Asistente legal",
     image: "/imagenes/ecuador/team/camila-barrionuevo.jpg",
   },
   {
     name: "Cristina Villavicencio",
+    role: "Servicio al cliente",
     image: "/imagenes/ecuador/team/cristina-villavicencio.jpg",
   },
   {
     name: "Daniela Palacios",
+    role: "Abogada Cuenca / Asistente legal",
     image: "/imagenes/ecuador/team/daniela-palacios.jpg",
   },
   {
     name: "Dyan Aguilar",
+    role: "Asistente administrativo Cuenca",
     image: "/imagenes/ecuador/team/dyan-aguilar.jpg",
   },
   {
     name: "Katherin Arguello",
+    role: "Asistente legal / Avisa de cortes de migración",
     image: "/imagenes/ecuador/team/katherin-arguello.jpg",
   },
   {
     name: "Marcela Coronel",
+    role: "Directora del equipo de servicio al cliente",
     image: "/imagenes/ecuador/team/marcela-coronel.jpg",
   },
   {
-    name: "Mayra Tapia",
-    image: "/imagenes/ecuador/team/mayra-tapia.jpg",
-  },
-  {
     name: "Vanessa Lopez",
+    role: "Paralegal",
     image: "/imagenes/ecuador/team/vanessa-lopez.jpg",
   },
 ] as const;
@@ -566,17 +573,17 @@ export const team = [
   },
   {
     name: "Valeria Coronel",
-    role: "Asistente administrativo",
+    role: "Manager Cuenca / Asistente legal",
     image: null,
   },
   {
     name: "Cristina Villavicencio",
-    role: "Asistente administrativo",
+    role: "Servicio al cliente",
     image: "/imagenes/team/cristi-villavicencio.jpg",
   },
   {
     name: "Marcela Coronel",
-    role: "Asistente administrativo",
+    role: "Directora del equipo de servicio al cliente",
     image: "/imagenes/team/marcela-coronel.jpg",
   },
 ] as const;
