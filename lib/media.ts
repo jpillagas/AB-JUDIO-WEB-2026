@@ -9,8 +9,8 @@ export const media = {
   logoNeuhauser: "/imagenes/NEUHASERLAWpllc-LOGO-blanco.png",
   logoNeuhauserDark: "/imagenes/NEUHASERLAWpllc-LOGO-negro.png",
   hero: {
-    background: "/imagenes/hero-oficina.png",
-    portrait: "/imagenes/mark-hero.png",
+    background: "/imagenes/hero-oficina.jpg",
+    portrait: "/imagenes/mark-hero.webp",
   },
   pageHeroes: {
     nosotros:
@@ -24,7 +24,7 @@ export const media = {
     ecuador: "/imagenes/ecuador/oficina-equipo.jpg",
   },
   sections: {
-    whyUs: "/imagenes/SeccioNuestrosClientes.png",
+    whyUs: "/imagenes/SeccioNuestrosClientes.jpg",
     testimonials:
       "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1400&q=80",
     cta:
