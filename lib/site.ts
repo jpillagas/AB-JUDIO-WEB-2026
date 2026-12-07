@@ -524,7 +524,7 @@ export const team = [
   {
     name: "Marlene Piña",
     role: "Paralegal",
-    image: "/imagenes/team/marlene-pina.png",
+    image: "/imagenes/team/marlene-pina.jpg",
   },
   {
     name: "Melissa Zárate",
@@ -579,12 +579,12 @@ export const team = [
   {
     name: "Cristina Villavicencio",
     role: "Servicio al cliente",
-    image: "/imagenes/team/cristi-villavicencio.png",
+    image: "/imagenes/team/cristi-villavicencio.jpg",
   },
   {
     name: "Marcela Coronel",
     role: "Directora del equipo de servicio al cliente",
-    image: "/imagenes/team/marcela-coronel.png",
+    image: "/imagenes/team/marcela-coronel.jpg",
   },
 ] as const;
 
