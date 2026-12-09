@@ -156,19 +156,25 @@ export default function CinematicHero() {
         className="relative flex min-h-[72svh] flex-col overflow-hidden bg-black text-white lg:min-h-[40rem] xl:min-h-[44rem]"
       >
         <div className="absolute inset-0" aria-hidden>
-          <Image
-            src={media.sections.ecuadorOffice}
-            alt=""
-            fill
-            sizes="100vw"
-            className="object-cover object-[center_42%]"
-          />
-          <div className="absolute inset-0 hidden bg-[linear-gradient(90deg,rgba(0,0,0,0.58)_0%,rgba(0,0,0,0.28)_28%,transparent_52%)] md:block" />
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_0%,transparent_46%,rgba(0,0,0,0.42)_78%,rgba(0,0,0,0.62)_100%)] md:bg-[linear-gradient(180deg,transparent_0%,transparent_72%,rgba(0,0,0,0.38)_100%)]" />
+          <div className="absolute inset-0 md:left-[46%] lg:left-[44%]">
+            <Image
+              src={media.sections.ecuadorOffice}
+              alt=""
+              fill
+              sizes="(min-width: 768px) 60vw, 100vw"
+              className="object-cover object-[center_32%] md:object-[58%_40%]"
+            />
+            <div className="absolute inset-y-0 left-0 hidden w-36 bg-gradient-to-r from-black via-black/75 to-transparent md:block lg:w-48" />
+          </div>
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_0%,transparent_40%,rgba(0,0,0,0.72)_76%,rgba(0,0,0,0.88)_100%)] md:hidden" />
+          <div className="absolute inset-x-0 bottom-0 hidden h-24 bg-gradient-to-t from-black/80 to-transparent md:block" />
         </div>
 
-        <div className="container-x relative z-10 flex flex-1 flex-col justify-end pb-16 pt-16 sm:pb-28 md:pt-20">
-          <motion.div className="hero-rise relative max-w-xl lg:max-w-2xl" {...riseInView(0.08)}>
+        <div className="container-x relative z-10 grid flex-1 content-end pb-14 pt-16 md:content-center md:grid-cols-12 md:pb-16 md:pt-28">
+          <motion.div
+            className="hero-rise relative md:col-span-6 lg:col-span-5"
+            {...riseInView(0.08)}
+          >
             <div
               aria-hidden
               className="absolute -left-3 -right-2 -top-8 bottom-0 bg-[linear-gradient(180deg,transparent_0%,rgba(0,0,0,0.62)_22%,rgba(0,0,0,0.72)_100%)] md:hidden"

@@ -30,7 +30,7 @@ export default function HomeStats() {
     >
       <div
         ref={gridRef}
-        className="container-x relative grid grid-cols-1 gap-4 sm:-translate-y-12 sm:grid-cols-3 sm:gap-5 lg:-translate-y-14"
+        className="container-x relative grid grid-cols-1 gap-4 sm:translate-y-6 sm:grid-cols-3 sm:gap-5 lg:translate-y-8"
       >
         {site.stats.map((stat) => (
           <article
