@@ -142,12 +142,27 @@ html.lenis body {
   50% { transform: translateX(30%) rotate(5deg); opacity: 0.14; }
 }
 
+@keyframes hero-drift {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+
+.hero-drift {
+  animation: hero-drift 32s ease-in-out infinite alternate;
+  transform-origin: center center;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .marquee-track,
+  .hero-drift,
   [style*="grain-shift"],
   [style*="float-particle"],
   [style*="light-leak"] {
     animation: none !important;
+  }
+  .hero-rise {
+    opacity: 1 !important;
+    transform: none !important;
   }
   .reveal {
     opacity: 1;

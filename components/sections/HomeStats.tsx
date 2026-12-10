@@ -26,11 +26,11 @@ export default function HomeStats() {
   return (
     <section
       aria-label="Estadísticas"
-      className="relative z-30 bg-black px-0 pb-6 pt-2 sm:h-0 sm:overflow-visible sm:bg-transparent sm:pb-0 sm:pt-0"
+      className="relative z-30 bg-bone px-0 pb-10 pt-2 sm:h-0 sm:overflow-visible sm:bg-transparent sm:pb-0 sm:pt-0"
     >
       <div
         ref={gridRef}
-        className="container-x relative grid grid-cols-1 gap-4 sm:-translate-y-12 sm:grid-cols-3 sm:gap-5 lg:-translate-y-14"
+        className="container-x relative grid grid-cols-1 gap-4 sm:translate-y-6 sm:grid-cols-3 sm:gap-5 lg:translate-y-8"
       >
         {site.stats.map((stat) => (
           <article
