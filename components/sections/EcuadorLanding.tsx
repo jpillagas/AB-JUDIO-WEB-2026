@@ -7,6 +7,7 @@ import { ArrowRight, MessageCircle, Calendar } from "lucide-react";
 import { ecuadorLanding, ecuadorTeam, site } from "@/lib/site";
 import { media } from "@/lib/media";
 import ScrollReveal from "@/components/ScrollReveal";
+import TeamSection from "@/components/sections/TeamSection";
 
 export default function EcuadorLanding() {
   const whatsappHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(
@@ -93,42 +94,16 @@ export default function EcuadorLanding() {
         </div>
       </section>
 
-      {/* Equipo — dark */}
-      <section className="bg-ink py-16 text-white lg:py-20">
-        <div className="container-x">
-          <ScrollReveal className="text-center">
-            <span className="eyebrow">+ Equipo Ecuador</span>
-            <h2 className="display-2 mt-4 text-white">
-              {ecuadorLanding.teamTitle}
-            </h2>
-            <p className="mx-auto mt-3 max-w-xl text-sm text-bone/65">
-              {ecuadorLanding.teamLead}
-            </p>
-          </ScrollReveal>
-
-          <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-4">
-            {ecuadorTeam.map((person) => (
-              <div key={person.name} className="text-center">
-                <div className="relative mx-auto aspect-square w-full max-w-[120px] overflow-hidden rounded-full bg-white/10 ring-1 ring-white/15 sm:max-w-[132px]">
-                  <Image
-                    src={person.image}
-                    alt={`${person.name}, ${person.role}`}
-                    fill
-                    sizes="132px"
-                    className="object-cover object-top"
-                  />
-                </div>
-                <p className="mt-2.5 text-[11px] font-medium leading-snug text-white sm:text-xs">
-                  {person.name}
-                </p>
-                <p className="mt-1 text-[10px] leading-snug text-bone/65 sm:text-[11px]">
-                  {person.role}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <TeamSection
+        eyebrow="+ Equipo Ecuador"
+        title={
+          <>
+            Quiénes <span className="text-gold">somos</span>
+          </>
+        }
+        lead={ecuadorLanding.teamLead}
+        people={ecuadorTeam}
+      />
 
       {/* CTA: cita / asesor — light */}
       <section
